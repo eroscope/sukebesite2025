@@ -1291,9 +1291,9 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 797,
+    "people": 798,
     "works": 405,
-    "topics": 3443
+    "topics": 3444
   },
   "people": [
     {
@@ -2910,6 +2910,10 @@
     },
     {
       "name": "木村絵里子",
+      "articles": 1
+    },
+    {
+      "name": "本城ひめ花",
       "articles": 1
     },
     {
@@ -9122,7 +9126,7 @@
     },
     {
       "name": "グラビア動画",
-      "articles": 6
+      "articles": 7
     },
     {
       "name": "グラビア画像",
@@ -9402,7 +9406,7 @@
     },
     {
       "name": "サンプル動画",
-      "articles": 41
+      "articles": 42
     },
     {
       "name": "サンプル画像",
@@ -14822,6 +14826,10 @@
     },
     {
       "name": "恋のおわり",
+      "articles": 1
+    },
+    {
+      "name": "恋の聖域+",
       "articles": 1
     },
     {
