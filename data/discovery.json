@@ -1290,7 +1290,7 @@
   "counts": {
     "people": 796,
     "works": 404,
-    "topics": 3438
+    "topics": 3439
   },
   "people": [
     {
@@ -9163,7 +9163,7 @@
     },
     {
       "name": "ゲーム",
-      "articles": 14
+      "articles": 15
     },
     {
       "name": "ゲームイベント",
@@ -11691,7 +11691,7 @@
     },
     {
       "name": "レトロゲーム",
-      "articles": 2
+      "articles": 3
     },
     {
       "name": "レポート",
@@ -13834,6 +13834,10 @@
       "articles": 1
     },
     {
+      "name": "女性キャラクター",
+      "articles": 1
+    },
+    {
       "name": "女性ファッション誌",
       "articles": 1
     },
@@ -15711,7 +15715,7 @@
     },
     {
       "name": "格闘ゲーム",
-      "articles": 3
+      "articles": 4
     },
     {
       "name": "桂正和",
@@ -16891,7 +16895,7 @@
     },
     {
       "name": "画像スレ",
-      "articles": 19
+      "articles": 20
     },
     {
       "name": "画像ネタ",
