@@ -383,6 +383,7 @@
     "topics/topic-2d884d98abff.html",
     "topics/topic-2dbe53e68646.html",
     "topics/topic-2dc867eb37c6.html",
+    "topics/topic-2e1779ae840a.html",
     "topics/topic-2e405f854753.html",
     "topics/topic-2e494f665ea0.html",
     "topics/topic-2ec2be9eab78.html",
@@ -1291,7 +1292,7 @@
   "counts": {
     "people": 797,
     "works": 405,
-    "topics": 3439
+    "topics": 3441
   },
   "people": [
     {
@@ -10668,7 +10669,7 @@
     },
     {
       "name": "パーソナルジム",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "パーソナルトレーナー",
@@ -13556,7 +13557,7 @@
     },
     {
       "name": "大人ネタ",
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "大人向け",
@@ -17512,7 +17513,7 @@
     },
     {
       "name": "筋トレ",
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "筋トレ女子",
@@ -17796,6 +17797,10 @@
     },
     {
       "name": "美女3人",
+      "articles": 1
+    },
+    {
+      "name": "美女トレーナー",
       "articles": 1
     },
     {
@@ -18432,6 +18437,10 @@
     },
     {
       "name": "裏技",
+      "articles": 1
+    },
+    {
+      "name": "補助動画",
       "articles": 1
     },
     {
