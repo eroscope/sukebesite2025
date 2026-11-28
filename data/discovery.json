@@ -1288,8 +1288,8 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 796,
-    "works": 404,
+    "people": 797,
+    "works": 405,
     "topics": 3439
   },
   "people": [
@@ -1523,6 +1523,10 @@
     },
     {
       "name": "ジヨンちゃん",
+      "articles": 1
+    },
+    {
+      "name": "スイちゃん",
       "articles": 1
     },
     {
@@ -4609,6 +4613,10 @@
     },
     {
       "code": "300MIUM-1441",
+      "articles": 1
+    },
+    {
+      "code": "300MIUM-1442",
       "articles": 1
     },
     {
@@ -9395,7 +9403,7 @@
     },
     {
       "name": "サンプル画像",
-      "articles": 13
+      "articles": 14
     },
     {
       "name": "サービスカット",
@@ -11255,7 +11263,7 @@
     },
     {
       "name": "マルチ勧誘",
-      "articles": 3
+      "articles": 4
     },
     {
       "name": "マルチ商法",
@@ -17443,7 +17451,7 @@
     },
     {
       "name": "立ちバック",
-      "articles": 8
+      "articles": 9
     },
     {
       "name": "立ち姿勢",
