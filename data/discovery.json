@@ -627,6 +627,7 @@
     "topics/topic-73773dcb8f71.html",
     "topics/topic-73c3d99c8ce8.html",
     "topics/topic-73ef55f7fae4.html",
+    "topics/topic-740b0fdc047e.html",
     "topics/topic-743690ac5f83.html",
     "topics/topic-745d44a229e9.html",
     "topics/topic-7464eb4ff510.html",
@@ -1293,7 +1294,7 @@
   ],
   "counts": {
     "people": 798,
-    "works": 405,
+    "works": 406,
     "topics": 3444
   },
   "people": [
@@ -4865,6 +4866,10 @@
     },
     {
       "code": "DSS-247",
+      "articles": 1
+    },
+    {
+      "code": "DSS-248",
       "articles": 1
     },
     {
@@ -12683,7 +12688,7 @@
     },
     {
       "name": "公式サンプル",
-      "articles": 49
+      "articles": 50
     },
     {
       "name": "公式サンプル動画",
@@ -17631,7 +17636,7 @@
     },
     {
       "name": "素人ナンパ",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "素人モニタリング",
