@@ -1302,7 +1302,7 @@
   "counts": {
     "people": 801,
     "works": 407,
-    "topics": 3465
+    "topics": 3466
   },
   "people": [
     {
@@ -12911,7 +12911,7 @@
     },
     {
       "name": "制服風衣装",
-      "articles": 10
+      "articles": 11
     },
     {
       "name": "刺激",
@@ -13727,6 +13727,10 @@
     },
     {
       "name": "大石忍",
+      "articles": 1
+    },
+    {
+      "name": "大胆なポーズ",
       "articles": 1
     },
     {
@@ -17347,7 +17351,7 @@
     },
     {
       "name": "眼鏡",
-      "articles": 13
+      "articles": 14
     },
     {
       "name": "眼鏡女子",
