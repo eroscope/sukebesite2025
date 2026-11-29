@@ -1302,7 +1302,7 @@
   "counts": {
     "people": 801,
     "works": 407,
-    "topics": 3463
+    "topics": 3465
   },
   "people": [
     {
@@ -7954,6 +7954,10 @@
       "articles": 2
     },
     {
+      "name": "おっパブ",
+      "articles": 1
+    },
+    {
       "name": "おはよう日本",
       "articles": 1
     },
@@ -13047,7 +13051,7 @@
     },
     {
       "name": "匿名掲示板",
-      "articles": 46
+      "articles": 47
     },
     {
       "name": "匿名新人",
@@ -15175,6 +15179,10 @@
     },
     {
       "name": "接吻性交",
+      "articles": 1
+    },
+    {
+      "name": "接客体験",
       "articles": 1
     },
     {
@@ -18099,7 +18107,7 @@
     },
     {
       "name": "胸元",
-      "articles": 123
+      "articles": 124
     },
     {
       "name": "胸元チラ見え",
