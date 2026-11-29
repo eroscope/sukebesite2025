@@ -1298,7 +1298,7 @@
   "counts": {
     "people": 799,
     "works": 407,
-    "topics": 3450
+    "topics": 3452
   },
   "people": [
     {
@@ -9147,7 +9147,7 @@
     },
     {
       "name": "グラビアアイドル",
-      "articles": 24
+      "articles": 25
     },
     {
       "name": "グラビアン魂",
@@ -14474,6 +14474,10 @@
       "articles": 2
     },
     {
+      "name": "屋外動画",
+      "articles": 1
+    },
+    {
       "name": "屋外撮影",
       "articles": 6
     },
@@ -15187,7 +15191,7 @@
     },
     {
       "name": "撮影会",
-      "articles": 6
+      "articles": 7
     },
     {
       "name": "撮影演出",
@@ -16095,7 +16099,7 @@
     },
     {
       "name": "水着",
-      "articles": 547
+      "articles": 548
     },
     {
       "name": "水着グラビア",
@@ -18411,6 +18415,10 @@
     },
     {
       "name": "蜜と罪。",
+      "articles": 1
+    },
+    {
+      "name": "行列",
       "articles": 1
     },
     {
