@@ -59,6 +59,7 @@
     "people/person-38f56991c304.html",
     "people/person-3a3b77827760.html",
     "people/person-3a94e9ef70a3.html",
+    "people/person-3d6fe03412e9.html",
     "people/person-3effcd4b28f3.html",
     "people/person-3f5b69af15c0.html",
     "people/person-3f80031938eb.html",
@@ -1295,8 +1296,8 @@
   ],
   "counts": {
     "people": 799,
-    "works": 406,
-    "topics": 3449
+    "works": 407,
+    "topics": 3450
   },
   "people": [
     {
@@ -1857,7 +1858,7 @@
     },
     {
       "name": "井上もも",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "井口裕香",
@@ -5458,6 +5459,10 @@
       "articles": 1
     },
     {
+      "code": "MIDA-881",
+      "articles": 1
+    },
+    {
       "code": "MIDV-461",
       "articles": 1
     },
@@ -7081,7 +7086,7 @@
     },
     {
       "name": "MOODYZ",
-      "articles": 70
+      "articles": 71
     },
     {
       "name": "MOODYZ DIVA",
@@ -12853,6 +12858,10 @@
     },
     {
       "name": "制服衣装",
+      "articles": 1
+    },
+    {
+      "name": "制服設定",
       "articles": 1
     },
     {
