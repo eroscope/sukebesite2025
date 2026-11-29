@@ -449,6 +449,7 @@
     "topics/topic-3e0c0cc25958.html",
     "topics/topic-3e440ff2345c.html",
     "topics/topic-3eacbc3bf943.html",
+    "topics/topic-3f03e210ca4a.html",
     "topics/topic-3f6efeaea921.html",
     "topics/topic-3fde562fbbcc.html",
     "topics/topic-3fe20114f34d.html",
@@ -545,6 +546,7 @@
     "topics/topic-596da9924f16.html",
     "topics/topic-5a57ba84695f.html",
     "topics/topic-5b111165660c.html",
+    "topics/topic-5b35902754b8.html",
     "topics/topic-5b3ab36e05cb.html",
     "topics/topic-5b592521cfcd.html",
     "topics/topic-5bd4aee87c10.html",
@@ -1298,7 +1300,7 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 799,
+    "people": 800,
     "works": 407,
     "topics": 3459
   },
@@ -3521,6 +3523,10 @@
     },
     {
       "name": "瀬田一花",
+      "articles": 1
+    },
+    {
+      "name": "瀬緒凛",
       "articles": 1
     },
     {
@@ -6513,7 +6519,7 @@
     },
     {
       "name": "AV女優",
-      "articles": 241
+      "articles": 242
     },
     {
       "name": "AV女優検索",
@@ -8413,7 +8419,7 @@
     },
     {
       "name": "アイデアポケット",
-      "articles": 10
+      "articles": 11
     },
     {
       "name": "アイドリング!!!",
@@ -11009,7 +11015,7 @@
     },
     {
       "name": "プレステージ",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "プレバト",
@@ -11033,7 +11039,7 @@
     },
     {
       "name": "プロフィール画像",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "プロ雀士",
@@ -12817,7 +12823,7 @@
     },
     {
       "name": "出演作品",
-      "articles": 4
+      "articles": 5
     },
     {
       "name": "出演者ランキング",
