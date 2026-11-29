@@ -1296,7 +1296,7 @@
   "counts": {
     "people": 799,
     "works": 406,
-    "topics": 3444
+    "topics": 3449
   },
   "people": [
     {
@@ -7000,6 +7000,10 @@
       "articles": 1
     },
     {
+      "name": "LINE",
+      "articles": 1
+    },
+    {
       "name": "LUNA",
       "articles": 1
     },
@@ -7905,6 +7909,10 @@
     },
     {
       "name": "おじさん、あそぼ",
+      "articles": 1
+    },
+    {
+      "name": "おじさん構文",
       "articles": 1
     },
     {
@@ -9077,6 +9085,10 @@
     },
     {
       "name": "ギャル芸能人",
+      "articles": 1
+    },
+    {
+      "name": "クソ客",
       "articles": 1
     },
     {
@@ -18648,6 +18660,10 @@
       "articles": 4
     },
     {
+      "name": "論破",
+      "articles": 1
+    },
+    {
       "name": "謎の光",
       "articles": 1
     },
@@ -19581,6 +19597,10 @@
     },
     {
       "name": "風俗体験談",
+      "articles": 1
+    },
+    {
+      "name": "風俗嬢",
       "articles": 1
     },
     {
