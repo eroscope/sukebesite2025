@@ -1300,7 +1300,7 @@
   "counts": {
     "people": 799,
     "works": 407,
-    "topics": 3452
+    "topics": 3454
   },
   "people": [
     {
@@ -10413,7 +10413,7 @@
     },
     {
       "name": "ハプニング",
-      "articles": 4
+      "articles": 5
     },
     {
       "name": "ハマーン・カーン",
@@ -11244,6 +11244,10 @@
       "articles": 1
     },
     {
+      "name": "マジック",
+      "articles": 1
+    },
+    {
       "name": "マジックミラー",
       "articles": 2
     },
@@ -11329,6 +11333,10 @@
     },
     {
       "name": "ミスSPA2025",
+      "articles": 1
+    },
+    {
+      "name": "ミスディレクション",
       "articles": 1
     },
     {
@@ -18049,7 +18057,7 @@
     },
     {
       "name": "胸元",
-      "articles": 122
+      "articles": 123
     },
     {
       "name": "胸元チラ見え",
