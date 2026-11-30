@@ -1127,6 +1127,7 @@
     "topics/topic-eecd7740d9de.html",
     "topics/topic-ef05d333e3af.html",
     "topics/topic-ef162ea8895d.html",
+    "topics/topic-ef416d2e9b03.html",
     "topics/topic-ef817736039a.html",
     "topics/topic-efacc27bc2dc.html",
     "topics/topic-efc8194a8e24.html",
@@ -1301,7 +1302,7 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 805,
+    "people": 806,
     "works": 407,
     "topics": 3473
   },
@@ -4427,6 +4428,10 @@
       "articles": 1
     },
     {
+      "name": "青葉香奈",
+      "articles": 1
+    },
+    {
       "name": "静河ちゃん",
       "articles": 1
     },
@@ -6508,7 +6513,7 @@
     },
     {
       "name": "AVデビュー",
-      "articles": 58
+      "articles": 59
     },
     {
       "name": "AVパッケージ",
@@ -6748,7 +6753,7 @@
     },
     {
       "name": "E-BODY",
-      "articles": 19
+      "articles": 20
     },
     {
       "name": "ED治療",
@@ -13828,7 +13833,7 @@
     },
     {
       "name": "太もも",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "太腿",
@@ -18296,7 +18301,7 @@
     },
     {
       "name": "自転車",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "自転車置き場",
