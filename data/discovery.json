@@ -389,6 +389,7 @@
     "topics/topic-2e1779ae840a.html",
     "topics/topic-2e405f854753.html",
     "topics/topic-2e494f665ea0.html",
+    "topics/topic-2ebcd3337b0f.html",
     "topics/topic-2ec2be9eab78.html",
     "topics/topic-2ed10f6b9881.html",
     "topics/topic-2f0913ed5df7.html",
@@ -1304,7 +1305,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3476
+    "topics": 3478
   },
   "people": [
     {
@@ -10301,7 +10302,7 @@
     },
     {
       "name": "ニコニコ動画",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "ニット",
@@ -16540,6 +16541,10 @@
       "articles": 1
     },
     {
+      "name": "清水みさと",
+      "articles": 1
+    },
+    {
       "name": "清水麻璃亜",
       "articles": 1
     },
@@ -17870,6 +17875,10 @@
     {
       "name": "結婚",
       "articles": 2
+    },
+    {
+      "name": "結婚ニュース",
+      "articles": 1
     },
     {
       "name": "結婚生活",
