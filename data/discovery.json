@@ -1301,9 +1301,9 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 804,
+    "people": 805,
     "works": 407,
-    "topics": 3472
+    "topics": 3473
   },
   "people": [
     {
@@ -2896,6 +2896,10 @@
     },
     {
       "name": "有村藍里",
+      "articles": 1
+    },
+    {
+      "name": "有栖",
       "articles": 1
     },
     {
@@ -10476,7 +10480,7 @@
     },
     {
       "name": "ハメ撮り",
-      "articles": 44
+      "articles": 45
     },
     {
       "name": "ハメ撮り風",
@@ -11180,7 +11184,7 @@
     },
     {
       "name": "ホテル",
-      "articles": 10
+      "articles": 11
     },
     {
       "name": "ホテルウーマン",
@@ -13909,6 +13913,10 @@
     {
       "name": "女子アナ設定",
       "articles": 2
+    },
+    {
+      "name": "女子アナ風",
+      "articles": 1
     },
     {
       "name": "女子ゴルフ",
@@ -17752,7 +17760,7 @@
     },
     {
       "name": "素人",
-      "articles": 16
+      "articles": 17
     },
     {
       "name": "素人AV",
