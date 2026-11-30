@@ -1303,7 +1303,7 @@
   "counts": {
     "people": 803,
     "works": 407,
-    "topics": 3469
+    "topics": 3472
   },
   "people": [
     {
@@ -9927,6 +9927,10 @@
       "articles": 2
     },
     {
+      "name": "ソープ嬢",
+      "articles": 1
+    },
+    {
       "name": "ゾンビのあふれた世界で俺だけが襲われない",
       "articles": 2
     },
@@ -13163,6 +13167,10 @@
       "articles": 1
     },
     {
+      "name": "収入公開",
+      "articles": 1
+    },
+    {
       "name": "収録NG",
       "articles": 1
     },
@@ -15596,6 +15604,10 @@
     },
     {
       "name": "月刊モバイルアクトレス完全版",
+      "articles": 1
+    },
+    {
+      "name": "月収",
       "articles": 1
     },
     {
