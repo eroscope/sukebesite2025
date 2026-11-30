@@ -521,6 +521,7 @@
     "topics/topic-5112ff0d458b.html",
     "topics/topic-51138b9db6a2.html",
     "topics/topic-513e9a89694e.html",
+    "topics/topic-5225e6cbee47.html",
     "topics/topic-52bc074edf26.html",
     "topics/topic-52e3f725480b.html",
     "topics/topic-536c40f98792.html",
@@ -1300,9 +1301,9 @@
     "works/work-snos-409.html"
   ],
   "counts": {
-    "people": 802,
+    "people": 803,
     "works": 407,
-    "topics": 3468
+    "topics": 3469
   },
   "people": [
     {
@@ -1864,6 +1865,10 @@
     {
       "name": "井上もも",
       "articles": 2
+    },
+    {
+      "name": "井上和",
+      "articles": 1
     },
     {
       "name": "井口裕香",
@@ -8430,6 +8435,10 @@
       "articles": 1
     },
     {
+      "name": "アイス",
+      "articles": 1
+    },
+    {
       "name": "アイス移動販売",
       "articles": 1
     },
@@ -12139,7 +12148,7 @@
     },
     {
       "name": "乃木坂46",
-      "articles": 6
+      "articles": 7
     },
     {
       "name": "乃音のの",
@@ -18783,7 +18792,7 @@
     },
     {
       "name": "谷間",
-      "articles": 11
+      "articles": 12
     },
     {
       "name": "豊島実季",
@@ -19867,7 +19876,7 @@
     },
     {
       "name": "黄色いワンピース",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "黄色い衣装",
