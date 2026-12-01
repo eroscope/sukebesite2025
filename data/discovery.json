@@ -1310,8 +1310,8 @@
   ],
   "counts": {
     "people": 807,
-    "works": 408,
-    "topics": 3498
+    "works": 409,
+    "topics": 3500
   },
   "people": [
     {
@@ -5733,6 +5733,10 @@
       "articles": 1
     },
     {
+      "code": "OME-735",
+      "articles": 1
+    },
+    {
       "code": "OPDA-001",
       "articles": 1
     },
@@ -6608,6 +6612,10 @@
     },
     {
       "name": "AV雑談",
+      "articles": 1
+    },
+    {
+      "name": "Air control",
       "articles": 1
     },
     {
@@ -9245,6 +9253,10 @@
     {
       "name": "グラドル",
       "articles": 11
+    },
+    {
+      "name": "グラビアDVD",
+      "articles": 1
     },
     {
       "name": "グラビアアイドル",
@@ -17052,7 +17064,7 @@
     },
     {
       "name": "田野憂",
-      "articles": 2
+      "articles": 3
     },
     {
       "name": "田﨑さくら",
