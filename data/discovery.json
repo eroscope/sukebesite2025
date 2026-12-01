@@ -296,6 +296,7 @@
     "topics/topic-1536d20dc959.html",
     "topics/topic-15690ba6bf52.html",
     "topics/topic-15af117d0572.html",
+    "topics/topic-15be8a9e07cd.html",
     "topics/topic-16288155e65c.html",
     "topics/topic-1647288711c1.html",
     "topics/topic-16d972117dd5.html",
@@ -1311,7 +1312,7 @@
   "counts": {
     "people": 807,
     "works": 409,
-    "topics": 3500
+    "topics": 3501
   },
   "people": [
     {
@@ -14004,7 +14005,7 @@
     },
     {
       "name": "女子アナ",
-      "articles": 140
+      "articles": 141
     },
     {
       "name": "女子アナ設定",
@@ -14360,6 +14361,10 @@
     },
     {
       "name": "宮川みやび",
+      "articles": 1
+    },
+    {
+      "name": "宮本夢羅",
       "articles": 1
     },
     {
@@ -17268,7 +17273,7 @@
     },
     {
       "name": "白T",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "白Tシャツ",
@@ -18276,7 +18281,7 @@
     },
     {
       "name": "胸元",
-      "articles": 124
+      "articles": 125
     },
     {
       "name": "胸元チラ見え",
@@ -19576,7 +19581,7 @@
     },
     {
       "name": "階段",
-      "articles": 2
+      "articles": 3
     },
     {
       "name": "際どい衣装",
