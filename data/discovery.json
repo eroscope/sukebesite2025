@@ -1311,7 +1311,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3495
+    "topics": 3498
   },
   "people": [
     {
@@ -9256,7 +9256,7 @@
     },
     {
       "name": "グラビア動画",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "グラビア画像",
@@ -9536,7 +9536,7 @@
     },
     {
       "name": "サンプル動画",
-      "articles": 43
+      "articles": 44
     },
     {
       "name": "サンプル画像",
@@ -11973,6 +11973,10 @@
     {
       "name": "ワールドビジネスサテライト",
       "articles": 2
+    },
+    {
+      "name": "一人二役",
+      "articles": 1
     },
     {
       "name": "一人称視点",
@@ -15039,6 +15043,10 @@
       "articles": 1
     },
     {
+      "name": "恋の魔法は猫じゃらし",
+      "articles": 1
+    },
+    {
       "name": "恋人",
       "articles": 1
     },
@@ -16016,6 +16024,10 @@
     },
     {
       "name": "桜井千春",
+      "articles": 1
+    },
+    {
+      "name": "桜井木穂",
       "articles": 1
     },
     {
