@@ -1306,7 +1306,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3481
+    "topics": 3482
   },
   "people": [
     {
@@ -3191,7 +3191,7 @@
     },
     {
       "name": "森咲智美",
-      "articles": 2
+      "articles": 3
     },
     {
       "name": "森山みなみ",
@@ -10827,7 +10827,7 @@
     },
     {
       "name": "ビキニ",
-      "articles": 217
+      "articles": 218
     },
     {
       "name": "ビジネススーツ",
@@ -10844,6 +10844,10 @@
     {
       "name": "ビリヤード",
       "articles": 2
+    },
+    {
+      "name": "ビーチ",
+      "articles": 1
     },
     {
       "name": "ビール",
@@ -16231,7 +16235,7 @@
     },
     {
       "name": "水着",
-      "articles": 549
+      "articles": 550
     },
     {
       "name": "水着グラビア",
