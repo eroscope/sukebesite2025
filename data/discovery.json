@@ -552,6 +552,7 @@
     "topics/topic-5b111165660c.html",
     "topics/topic-5b35902754b8.html",
     "topics/topic-5b3ab36e05cb.html",
+    "topics/topic-5b442f8aa3dd.html",
     "topics/topic-5b592521cfcd.html",
     "topics/topic-5bd4aee87c10.html",
     "topics/topic-5c57b67662fa.html",
@@ -1310,7 +1311,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3494
+    "topics": 3495
   },
   "people": [
     {
@@ -6470,6 +6471,10 @@
       "articles": 7
     },
     {
+      "name": "AI類似度",
+      "articles": 1
+    },
+    {
       "name": "AI高画質化",
       "articles": 1
     },
@@ -6563,7 +6568,7 @@
     },
     {
       "name": "AV女優",
-      "articles": 245
+      "articles": 246
     },
     {
       "name": "AV女優検索",
@@ -12167,7 +12172,7 @@
     },
     {
       "name": "中原美佑",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "中国",
@@ -12483,7 +12488,7 @@
     },
     {
       "name": "似てる女優",
-      "articles": 14
+      "articles": 15
     },
     {
       "name": "似鳥沙也加",
@@ -19791,7 +19796,7 @@
     },
     {
       "name": "顔比較",
-      "articles": 9
+      "articles": 10
     },
     {
       "name": "顔認識",
