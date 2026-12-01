@@ -1310,7 +1310,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3493
+    "topics": 3494
   },
   "people": [
     {
@@ -8334,6 +8334,10 @@
       "articles": 1
     },
     {
+      "name": "ぼかし",
+      "articles": 1
+    },
+    {
       "name": "ぽちゃ体型",
       "articles": 1
     },
@@ -10519,7 +10523,7 @@
     },
     {
       "name": "ハプニング",
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "ハマーン・カーン",
@@ -14087,7 +14091,7 @@
     },
     {
       "name": "女性画像",
-      "articles": 12
+      "articles": 13
     },
     {
       "name": "女性芸能人",
@@ -19251,7 +19255,7 @@
     },
     {
       "name": "配信",
-      "articles": 3
+      "articles": 4
     },
     {
       "name": "配信作品",
