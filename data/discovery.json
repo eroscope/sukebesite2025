@@ -298,6 +298,7 @@
     "topics/topic-15af117d0572.html",
     "topics/topic-16288155e65c.html",
     "topics/topic-1647288711c1.html",
+    "topics/topic-16d972117dd5.html",
     "topics/topic-17.html",
     "topics/topic-17198cf6e2b3.html",
     "topics/topic-178a484f3547.html",
@@ -1308,7 +1309,7 @@
   "counts": {
     "people": 807,
     "works": 408,
-    "topics": 3484
+    "topics": 3487
   },
   "people": [
     {
@@ -6892,6 +6893,14 @@
       "articles": 1
     },
     {
+      "name": "GANTZ",
+      "articles": 1
+    },
+    {
+      "name": "GANTZスーツ",
+      "articles": 1
+    },
+    {
       "name": "GIF",
       "articles": 50
     },
@@ -9325,7 +9334,7 @@
     },
     {
       "name": "ゲーム画像",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "ゲーム紹介",
@@ -9377,7 +9386,7 @@
     },
     {
       "name": "コラボ",
-      "articles": 1
+      "articles": 2
     },
     {
       "name": "コラボ衣装",
@@ -10246,6 +10255,10 @@
     {
       "name": "ドラマ",
       "articles": 5
+    },
+    {
+      "name": "ドルフィンウェーブ",
+      "articles": 1
     },
     {
       "name": "ドルフィンパンツ",
